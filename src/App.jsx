@@ -32,9 +32,7 @@ const App = () => {
   // The 'check' function was unused and its logic is better handled by protected routes or direct navigation.
 
   // Function to check if a link is active
-  const isActive = (path) => {
-    return location.pathname === path ? 'active' : '';
-  };
+  // Removed unused isActive function
 
   // Handle search input
   const handleSearch = (e) => {
